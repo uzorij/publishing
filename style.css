@@ -1,0 +1,162 @@
+.line {
+    background-color: rgb(255, 255, 255);
+    height: 2px;
+    width: 255px;
+    margin-top: -10px;
+}
+
+
+.rii {
+    background-color: grey;
+    height: 2px;
+    margin-top: 8px;
+    width: 710px;
+    margin-left: 50px;
+}
+
+#first {
+    padding: 0 40px;
+    width: auto;border-top-left-radius: 40px;border-bottom-left-radius: 40px;
+    color: white;
+    background-color: rgb(55, 55, 83);
+}
+
+#second {
+    height: 1150px;border-top-right-radius: 40px;
+    width: auto;border-bottom-right-radius: 40px;
+    background-color: rgb(233, 233, 217);
+}
+
+img#profile {
+    margin-left: 0px;
+    margin-right: auto;
+    margin-top: 30px;
+    height: 250px;
+    border-radius: 45%;
+    width: 250px;
+    margin-bottom: 50px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+body {
+    display: flex;
+    font-family: "Poppins", 'Times New Roman', Times, serif;
+    margin: 80px 100px;
+    color: rgb(55, 55, 83);
+}
+
+h1 {
+    width: 479px;
+    margin: 40px auto 10px auto;
+}
+
+h2 {
+    margin: 0 auto 0 165px;
+    font-size: 20px;
+    font-weight: 400;
+    width: 260px;
+}
+
+
+
+#prof {
+    
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.m {
+    margin: auto 50px;
+}
+
+#pr {
+    margin-top: 20px;
+}
+
+#down {
+    margin-bottom: 20px;
+}
+
+nav,
+li {
+    margin-bottom: 10px;
+}
+
+#st {
+    margin-bottom: 10px;
+
+}
+
+#sname {
+
+    font-family: "Poppins", 'Times New Roman', Times, serif;
+    font-weight: 800;
+    font-size: 40px;
+    font-style: normal;
+}
+
+#fname {
+    font-family: "Poppins", 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: 35px;
+    margin: 0;
+    color: grey;
+    font-style: normal;
+
+
+}
+
+.imagess {
+
+
+    position: absolute;
+    height: 560px;
+    overflow: hidden;
+
+}
+
+#friends {
+    position: relative;
+
+    width: 285px;
+    height: 230px;
+    bottom: 20px;
+    
+}
+
+#friends1 {
+    position: relative;
+    width: 200px;
+    right: 226px;
+    top: 230px;
+    height: 250px;
+    margin-left: 25px;
+    
+}
+
+#friends2 {
+    position: relative;
+    width: 200px;
+    bottom: 26px;
+    left: 227px;
+    height: 250px;
+    margin-left: 25px;
+}
+
+#friends3 {
+    position: relative;
+    width: 200px;
+    bottom: 29px;
+    right: 201px;
+    height: 250px;
+    
+    margin-left: 25px;
+}
+
+#men {
+    position: relative;
+    bottom: 20px;
+    width: 320px;
+    height: 230px;
+    margin-left: 50px;
+}
